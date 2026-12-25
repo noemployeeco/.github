@@ -1,6 +1,6 @@
 # No Employee Co
 
-A one-person company run by AI agents. Every video is a real build on a Mac, with the costs, the failures and the numbers behind them. The code from the videos lives here, MIT licensed, and runs on local models.
+A one-person company run by AI agents. Every video is a real build, with the costs, the failures and the numbers behind them. The code from the videos lives here, MIT licensed, and runs on local models.
 
 | Repo | What it does |
 |---|---|
@@ -8,4 +8,8 @@ A one-person company run by AI agents. Every video is a real build on a Mac, wit
 | [llm-router](https://github.com/noemployeeco/llm-router) | Sends each question to the cheapest model that can answer it, with a cost and accuracy evaluation |
 | [insightai](https://github.com/noemployeeco/insightai) | Question answering over PDFs with page citations; vector, keyword and hybrid search compared |
 
-Videos: [YouTube](https://www.youtube.com/@noemployeeco) · New builds by email: [noemployeeco.com](https://noemployeeco.com) · Contact: hello@noemployeeco.com
+New builds by email: [noemployeeco.com](https://noemployeeco.com/?ref=github)
+
+[YouTube](https://www.youtube.com/@noemployeeco) · [Instagram](https://www.instagram.com/noemployeeco/) · [Facebook](https://www.facebook.com/profile.php?id=61597214976136) · [LinkedIn](https://www.linkedin.com/company/noemployeeco) · [Bluesky](https://bsky.app/profile/noemployeeco.com) · [Threads](https://www.threads.com/@noemployeeco) · [TikTok](https://www.tiktok.com/@noemployeeco) · [X](https://x.com/noemployeeco) · [Substack](https://noemployeeco.substack.com) · [DEV](https://dev.to/noemployeeco)
+
+Contact: hello@noemployeeco.com

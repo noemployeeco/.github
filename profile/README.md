@@ -10,6 +10,6 @@ A one-person company run by AI agents. Every video is a real build, with the cos
 
 New builds by email: [noemployeeco.com](https://noemployeeco.com/?ref=github)
 
-[YouTube](https://www.youtube.com/@noemployeeco) · [Instagram](https://www.instagram.com/noemployeeco/) · [Facebook](https://www.facebook.com/profile.php?id=61597214976136) · [LinkedIn](https://www.linkedin.com/company/noemployeeco) · [Bluesky](https://bsky.app/profile/noemployeeco.com) · [Threads](https://www.threads.com/@noemployeeco) · [TikTok](https://www.tiktok.com/@noemployeeco) · [X](https://x.com/noemployeeco) · [Substack](https://noemployeeco.substack.com) · [DEV](https://dev.to/noemployeeco)
+[YouTube](https://www.youtube.com/@noemployeeco) · [Instagram](https://www.instagram.com/noemployeeco/) · [Facebook](https://www.facebook.com/profile.php?id=61597214976136) · [LinkedIn](https://www.linkedin.com/company/noemployeeco) · [Bluesky](https://bsky.app/profile/noemployeeco.com) · [Threads](https://www.threads.com/@noemployeeco) · [TikTok](https://www.tiktok.com/@noemployeeco) · [X](https://x.com/noemployeeco) · [Substack](https://noemployeeco.substack.com) · [Gumroad](https://noemployeeco.gumroad.com) · [DEV](https://dev.to/noemployeeco)
 
 Contact: hello@noemployeeco.com
